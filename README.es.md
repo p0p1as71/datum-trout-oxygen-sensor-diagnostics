@@ -4,6 +4,12 @@
 
 **Autor:** Ricardo Rubio Albacete · DATUM LAB · [ORCID](https://orcid.org/0009-0000-2425-584X)
 
+## Candidato editorial v0.2 (17-12-2026)
+
+[Manuscrito bilingüe revisado](manuscript/DATUM_L04_Candidate_ES_EN_v0.2.md) · [Revisión crítica](review/REVIEW_ES_EN.md) · [Manifiesto de auditoría](review/REVIEW_MANIFEST.json).
+
+Contrafactual sintético sin fallo: las 15/30 coincidencias de alarma en deriva común también existen sin fallo; ningún nuevo punto de alarma. Con cuatro lecturas iguales, 1.737 grupos sin coincidencia en LRO. Sin validación de averías reales. Los resultados previos quedan intactos; el candidato actual sustituye interpretaciones editoriales anteriores, no las evidencias congeladas. Candidato exploratorio, sin revisión por pares ni aprobación para difusión.
+
 ## Pregunta y hallazgos preliminares
 
 ¿Pueden las sondas redundantes ayudar a distinguir fallo instrumental de cambio real del proceso? Piloto **sintético** L04-E01: 180 series independientes de siete días (30 por categoría de fallo o limpia), dos sondas con ruido independiente y proceso subyacente común. Las reglas combinadas detectaron 30/30 derivas individuales frente a 15/30 con las reglas de una sola sonda; demora media de 25,92 h entre los episodios detectados frente a 7,83 h en el subconjunto menor detectado por sonda única. Las demoras no son directamente comparables porque difieren los subconjuntos detectados. Deriva común: 15/30 para ambos enfoques, no atribuibles a la redundancia; otras alarmas de proceso pueden coincidir con intervalos de fallo.
