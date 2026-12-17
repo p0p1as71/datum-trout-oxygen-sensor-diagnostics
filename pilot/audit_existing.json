@@ -1,0 +1,16 @@
+{
+  "input_hashes_checked": 9,
+  "figure_hashes_checked": 6,
+  "L02": {
+    "scenarios": 72,
+    "physical_n40": 72,
+    "max_mass_relative_residual": 1.03179875991e-14,
+    "max_n20_n40_delta": 0.0210060174949,
+    "n20_n40_below_0.1": 72,
+    "outlet_ge_5_min_lt_5": 17,
+    "max_overestimate": 4.43142857143,
+    "analytic_uniform_check": true
+  },
+  "post_hoc_note": "Discrepancy-only ablation uses existing synthetic outputs and frozen threshold; not confirmatory. No new simulation.",
+  "derived_sha256": "38fbe9e4093af130332f6756eea01561bf5dbe18abfaa3fa0770108712e38b37"
+}

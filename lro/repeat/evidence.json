@@ -1,0 +1,75 @@
+{
+  "study": "L04-E02",
+  "classification": "external exploratory observational benchmark",
+  "utc": "2026-12-17T17:52:53.433621+00:00",
+  "source_doi": "10.4211/hs.a6ea89ae20354e39b3c9f1228997e27a",
+  "source_commit": "1260f16ae254abadcd43d71ee1705c3eea1ea2d4",
+  "source_licence": "CC BY 4.0 (HydroShare data record)",
+  "inputs": {
+    "MainStreet2017.csv": {
+      "git_blob": "3ae403ae56387e5c3be5e240bb96a58b96d14f71",
+      "sha256": "83f5e965a46455da6404079125032162e37d123a3bcf92815c58493d5205ec69",
+      "bytes": 4957790,
+      "url": "https://raw.githubusercontent.com/AmberSJones/PyHydroQC/1260f16ae254abadcd43d71ee1705c3eea1ea2d4/LRO_data/MainStreet2017.csv"
+    },
+    "FranklinBasin2017.csv": {
+      "git_blob": "98c94af84495060ae4e84a81344f31f88c9dd004",
+      "sha256": "802b429e06b351a9289c8acfffe440c9a31c6c82a938553138454c00b2acdbc1",
+      "bytes": 4866349,
+      "url": "https://raw.githubusercontent.com/AmberSJones/PyHydroQC/1260f16ae254abadcd43d71ee1705c3eea1ea2d4/LRO_data/FranklinBasin2017.csv"
+    },
+    "Mendon2017.csv": {
+      "git_blob": "c2c0eebd98e746d3d96703ece0a0121f5c7de63c",
+      "sha256": "267f50e2f0a4ef9f28d581a3f373136d36c132e88126af9239b7da938d729a53",
+      "bytes": 4976532,
+      "url": "https://raw.githubusercontent.com/AmberSJones/PyHydroQC/1260f16ae254abadcd43d71ee1705c3eea1ea2d4/LRO_data/Mendon2017.csv"
+    },
+    "MainStreet_do_calib_dates.csv": {
+      "git_blob": "659a7171bf4459a4c78e3a4f6659041d49c14e0d",
+      "sha256": "c4a824505ff29386ae7654140bfb03baef6cbce22709b31aa5dbf85831216ad9",
+      "bytes": 547,
+      "url": "https://raw.githubusercontent.com/AmberSJones/PyHydroQC/1260f16ae254abadcd43d71ee1705c3eea1ea2d4/LRO_data/MainStreet_do_calib_dates.csv"
+    }
+  },
+  "selection": "Three QC-available annual 2017 site files, after screening label availability, before detector scoring.",
+  "code_sha256": "c4ca30aa13f52222d2dea637c9af7141fda48034910df7b6296134dca7116acc",
+  "protocol_sha256": "924c09876d210a7dffa83d7760aac550c87ad0b0f342ee3e729b569cda0f92f6",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "unit": "mg/L",
+  "source_timezone": "Mountain Standard Time, preserved as source labels",
+  "thresholds": {
+    "jump_mg_l_per_15min": 0.6,
+    "zero_change_run": 4
+  },
+  "calibration_summary": {
+    "intervals_all_years": 13,
+    "min_signed_mg_l": -0.4,
+    "max_signed_mg_l": 0.26,
+    "mean_absolute_mg_l": 0.215,
+    "intervals_2017": 3
+  },
+  "outputs": {
+    "quality.csv": {
+      "rows": 3,
+      "sha256": "339bd4b0d1e064b47e611875704340c4ba1b65f290595f2a345ebb432a71ef2c"
+    },
+    "metrics.csv": {
+      "rows": 16,
+      "sha256": "62db7cf4ee8d66634943c4ad499b4c3477b32eb01613645b4897556729c6782a"
+    },
+    "calibration_intervals_2017.csv": {
+      "rows": 3,
+      "sha256": "a44d2e844beabebe6c849dddad8b720743dd2adaaf869042af1e49b1bbefde42"
+    }
+  },
+  "limitations": [
+    "Technician qualifier is not independent sensor-fault truth.",
+    "No redundancy; river sites, not trout raceways; no operational threshold validation.",
+    "Calibration intervals are descriptive context, no drift-detection metric.",
+    "No point-level or source data redistribution; no independent Parquet check."
+  ]
+}

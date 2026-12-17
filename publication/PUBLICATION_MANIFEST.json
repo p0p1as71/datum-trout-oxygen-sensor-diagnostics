@@ -1,0 +1,21 @@
+{
+  "study": "L04",
+  "version": "0.2.1",
+  "release_authorization": "2026-12-17, explicit user authorization as exploratory preprint",
+  "classification": "editorial version; original numeric evidence unchanged; no field validation or peer review",
+  "files": {
+    "RIGHTS_AND_RELEASE.md": {
+      "sha256": "a1490f4e475f11bb64d96c9b577f6d0c5c4450ac0c2a25f35277d2c47926bc62",
+      "size": 1951
+    },
+    "DATUM_L04_Preprint_ES_EN_v0.2.1.md": {
+      "sha256": "6f83d199a6bf0309369c41f9b8b5b6f8302f0b603f1b28042c6d4ca1b79b2d2c",
+      "size": 18570
+    },
+    "DATUM_L04_Preprint_ES_EN_v0.2.1.pdf": {
+      "sha256": "09e17b4fbcd858d34e68127414fc6650e6f753f2c448a81cac323b1f883f7752",
+      "size": 104356
+    }
+  },
+  "pdf_pages": 6
+}

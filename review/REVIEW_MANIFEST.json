@@ -1,0 +1,41 @@
+{
+  "study": "L04",
+  "classification": "post-hoc editorial audit; no model tuning; no field acceptance",
+  "utc": "2026-12-17T18:36:32.433208+00:00",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sqlite": "3.55.0"
+  },
+  "inputs": {
+    "L04_series.csv": "b3adead824eda0cf31c9be913ce13962c595208c993318bb023f397125931ac9",
+    "evidence.json": "3140f81f79fa5cedc4f046f777a7b09bc6426f88be17f5f0fcbf0a8f5f860db1",
+    "MainStreet2017.csv": "83f5e965a46455da6404079125032162e37d123a3bcf92815c58493d5205ec69",
+    "FranklinBasin2017.csv": "802b429e06b351a9289c8acfffe440c9a31c6c82a938553138454c00b2acdbc1",
+    "Mendon2017.csv": "267f50e2f0a4ef9f28d581a3f373136d36c132e88126af9239b7da938d729a53",
+    "MainStreet_do_calib_dates.csv": "c4a824505ff29386ae7654140bfb03baef6cbce22709b31aa5dbf85831216ad9"
+  },
+  "artifacts": {
+    "REVIEW_ES_EN.md": "e1e3de4b4b93bd4092dc04c046f95873e67db5949ac0487dc6170e3f083c9abd",
+    "check_l04.json": "79110a7e6a0232d80ee61c0d411f9b476362b75f89f17b629142ddedd16707b2",
+    "check_l04.py": "9a139e11372227f135d51be439c820c8fb607fb8c0c8b9dc649193a5baa6a4b7"
+  },
+  "parquet_duckdb_arrow": "not independently executed; dependencies absent; original evidence preserved",
+  "author_review": "pending",
+  "editorial_candidate": {
+    "markdown": {
+      "sha256": "4918819549d0e7b75945395461a545e68a684b0cb2c0b60e210721809375f80b",
+      "bytes": 17494
+    },
+    "generated_pdf": {
+      "sha256": "7f6cc3ad6a09fc33194a089fec566f155340f5a567dcd7e8896d29faf9668a11",
+      "bytes": 102672
+    },
+    "saved_library_pdf": {
+      "sha256": "1704fd81e58692c3c4a35b01591ed7b37752a8d2ae9e20daf7d58e6ac8426a02",
+      "bytes": 127659
+    },
+    "readback_verification": "5 pages, exact extracted text and rendered pixels; saved PDF bytes differ from local render; both hashes recorded"
+  }
+}

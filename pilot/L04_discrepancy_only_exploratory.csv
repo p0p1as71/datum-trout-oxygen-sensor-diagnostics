@@ -1,0 +1,7 @@
+kind,episodes,detected,delay_h,false_groups,clean_weeks,recall,false_per_clean_week
+clean,0,0,,0,30,,0
+common_drift,30,0,,0,17.1428571429,0,0
+drift,30,30,43.9916666667,0,17.1428571429,1,0
+missing,30,0,,0,28.5714285714,0,0
+spike,30,30,0.75,0,29.8214285714,1,0
+stuck,30,29,4.95689655172,0,28.5714285714,0.966666666667,0
