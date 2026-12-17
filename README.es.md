@@ -1,0 +1,25 @@
+# DATUM LAB — Diagnóstico de sondas de oxígeno disuelto en acuicultura continental (L04)
+
+[English](README.md)
+
+**Autor:** Ricardo Rubio Albacete · DATUM LAB · [ORCID](https://orcid.org/0009-0000-2425-584X)
+
+## Pregunta y hallazgos preliminares
+
+¿Pueden las sondas redundantes ayudar a distinguir fallo instrumental de cambio real del proceso? Piloto **sintético** L04-E01: 180 series independientes de siete días (30 por categoría de fallo o limpia), dos sondas con ruido independiente y proceso subyacente común. Las reglas combinadas detectaron 30/30 derivas individuales frente a 15/30 con las reglas de una sola sonda; demora media de 25,92 h entre los episodios detectados frente a 7,83 h en el subconjunto menor detectado por sonda única. Las demoras no son directamente comparables porque difieren los subconjuntos detectados. Deriva común: 15/30 para ambos enfoques, no atribuibles a la redundancia; otras alarmas de proceso pueden coincidir con intervalos de fallo.
+
+La exploración post-hoc de discrepancia sola con umbral congelado detectó 30/30 derivas individuales, demora media de 43,99 h y 0/30 derivas comunes. Cero grupos falsos en esas series sintéticas para discrepancia sola; no garantiza ausencia de falsos positivos reales. Véanse [resumen](pilot/L04_summary.csv), [análisis de discrepancia sola](pilot/L04_discrepancy_only_exploratory.csv) y [auditoría](pilot/audit_existing.json). Una discrepancia no identifica la sonda culpable y el sesgo compartido puede ser invisible.
+
+## Puerta de datos reales
+
+Samuelsson et al. (2018), [10.2166/wst.2018.350](https://doi.org/10.2166/wst.2018.350), describe experimentos de fallo de sondas de oxígeno de alta frecuencia en depuradoras. El artículo indica que los datos preprocesados están disponibles a través del informe IVL C343 bajo CC BY 4.0; una tesis describe otra denominación de licencia. Aquí no se han verificado el archivo descargable ni su registro específico de licencia. Pendientes: adquisición, integridad, estructura, unidades, etiquetas y derechos. Un ensayo de respuesta a impulsos en depuradoras no equivale a validación acuícola. IN/OUT de Royer son lugares de medición diferentes, no sondas redundantes etiquetadas; no se pueden usar como verdad de fallo. No inferir averías de diferencias espaciales.
+
+## Reproducción y evidencias
+
+Se preservan el [protocolo congelado del piloto sintético conjunto](pilot/PROTOCOL_ES_EN.md), las [fuentes](pilot/SOURCES_ES_EN.md), el [código](pilot/run.py) y el [manifiesto de ejecución](pilot/evidence.json). Ejecutar los tres pilotos conjuntamente con `python pilot/run.py --output-root <directorio-existente>` en un entorno con NumPy, pandas y matplotlib. Arrow/DuckDB solo se usan si están disponibles. La ejecución original registró repetición determinista; el 2026-12-17 se cotejaron las huellas de las nueve tablas CSV y seis figuras. Este borrador contiene las tablas de resumen/escenarios pertinentes; el resto se puede regenerar y el archivo original completo permanece en DATUM LAB. No se utilizan datos empresariales.
+
+## Estado científico
+
+Investigación exclusivamente exploratoria. No se declara aceptación científica, consigna operativa, despliegue, validación de campo independiente ni DOI para esta línea. Preparar el repositorio no implica autorización de publicación. Las fuentes de terceros conservan sus derechos respectivos. El software original se rige por la licencia MIT del repositorio.
+
+[L01 — Biometric sampling](https://github.com/p0p1as71/datum-trout-biometric-sampling) · [L01 preprint](https://doi.org/10.5281/zenodo.25167461)
