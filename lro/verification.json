@@ -1,0 +1,9 @@
+{
+  "audit": "PASS",
+  "independent_implementation": "stdlib csv/datetime/state machine; no numpy/pandas; no source mutations",
+  "records": 105076,
+  "aggregate_metric_rows": 16,
+  "input_sha256": 4,
+  "output_sha256": 3,
+  "scope": "Integrity; all point and episode metrics, rates and delays; not independent clinical/fault truth."
+}
