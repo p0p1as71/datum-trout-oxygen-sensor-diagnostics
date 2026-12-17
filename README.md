@@ -10,9 +10,15 @@ Can redundant sensors help distinguish instrument faults from a genuine process 
 
 The post-hoc frozen-threshold discrepancy-only ablation detected 30/30 individual drift episodes, mean delay 43.99 h, and 0/30 common drifts. No false groups in these synthetic series for discrepancy alone; this is not a real-world false-positive guarantee. See [summary](pilot/L04_summary.csv), [discrepancy-only analysis](pilot/L04_discrepancy_only_exploratory.csv) and [audit](pilot/audit_existing.json). A mismatch does not identify which sensor is faulty, and shared bias may be invisible.
 
-## Real dataset gate
+## External observational comparison L04-E02 (completed)
 
-Samuelsson et al. (2018), [10.2166/wst.2018.350](https://doi.org/10.2166/wst.2018.350), describes high-frequency dissolved oxygen sensor fault experiments at water resource recovery facilities. The paper states that preprocessed data are available through IVL report C343 under CC BY 4.0; a thesis describes a different licensing designation. No downloadable dataset bytes or direct file-specific licensing record has been verified here. Real-data acquisition, integrity, schema, units, labels and rights remain pending. A wastewater impulse-response study is not the same as validation in aquaculture. Royer IN/OUT are different measurement locations, not redundant fault-labelled probes, and are not usable as fault ground truth. Do not infer sensor malfunction from spatial differences.
+Three 2017 QC-annotated dissolved oxygen series from Logan River Observatory were acquired and byte-verified (Jones et al., 2022, [CC BY 4.0 dataset](https://doi.org/10.4211/hs.a6ea89ae20354e39b3c9f1228997e27a)). 105,076 observations, 302 annotated points and 35 episodes. Frozen single-sensor rules detected 6/302 points (1.99%) and 4/35 episodes (11.43%); 846 alarm groups did not overlap an annotation (5.41 per eligible sensor-week). Unfavorable result, no post-hoc retuning. No independent fault truth or co-located redundant instruments, thus no validation of redundancy or trout farm diagnostics.
+
+[Bilingual report](lro/REPORT_ES_EN.md) · [E02 protocol](lro/PROTOCOL_L04_E02_ES_EN.md) · [metrics](lro/results/metrics.csv) · [evidence](lro/results/evidence.json) · [independent verification](lro/verification.json).
+
+## Candidate source IVL C343 (pending)
+
+Samuelsson et al. (2018), [10.2166/wst.2018.350](https://doi.org/10.2166/wst.2018.350), describes high-frequency dissolved oxygen sensor fault experiments at water resource recovery facilities. The paper states that preprocessed data are available through IVL report C343 under CC BY 4.0; a thesis describes a different licensing designation. No downloadable dataset bytes or direct file-specific licensing record has been verified here. For IVL C343, acquisition, integrity, schema, units, labels and rights remain pending. A wastewater impulse-response study is not the same as validation in aquaculture. Royer IN/OUT are different measurement locations, not redundant fault-labelled probes, and are not usable as fault ground truth. Do not infer sensor malfunction from spatial differences.
 
 ## Reproduction and evidence
 
