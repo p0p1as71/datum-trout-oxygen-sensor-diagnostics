@@ -10,9 +10,15 @@
 
 La exploración post-hoc de discrepancia sola con umbral congelado detectó 30/30 derivas individuales, demora media de 43,99 h y 0/30 derivas comunes. Cero grupos falsos en esas series sintéticas para discrepancia sola; no garantiza ausencia de falsos positivos reales. Véanse [resumen](pilot/L04_summary.csv), [análisis de discrepancia sola](pilot/L04_discrepancy_only_exploratory.csv) y [auditoría](pilot/audit_existing.json). Una discrepancia no identifica la sonda culpable y el sesgo compartido puede ser invisible.
 
-## Puerta de datos reales
+## Contraste observacional externo L04-E02 (completado)
 
-Samuelsson et al. (2018), [10.2166/wst.2018.350](https://doi.org/10.2166/wst.2018.350), describe experimentos de fallo de sondas de oxígeno de alta frecuencia en depuradoras. El artículo indica que los datos preprocesados están disponibles a través del informe IVL C343 bajo CC BY 4.0; una tesis describe otra denominación de licencia. Aquí no se han verificado el archivo descargable ni su registro específico de licencia. Pendientes: adquisición, integridad, estructura, unidades, etiquetas y derechos. Un ensayo de respuesta a impulsos en depuradoras no equivale a validación acuícola. IN/OUT de Royer son lugares de medición diferentes, no sondas redundantes etiquetadas; no se pueden usar como verdad de fallo. No inferir averías de diferencias espaciales.
+Se recuperaron y verificaron tres series de OD de 2017 con anotaciones técnicas de Logan River Observatory (Jones et al., 2022, [datos CC BY 4.0](https://doi.org/10.4211/hs.a6ea89ae20354e39b3c9f1228997e27a)). Total 105.076 observaciones, 302 puntos anotados y 35 episodios. Las reglas unisonda congeladas detectaron 6/302 puntos (1,99%) y 4/35 episodios (11,43%); 846 grupos de alarma sin coincidencia con anotaciones (5,41 por semana-sensor). Resultado desfavorable, sin reajuste posterior. No hay verdad independiente de avería ni sondas redundantes co-localizadas, por lo que E02 no valida la redundancia ni el diagnóstico en trucha.
+
+[Informe bilingüe](lro/REPORT_ES_EN.md) · [protocolo E02](lro/PROTOCOL_L04_E02_ES_EN.md) · [métricas](lro/results/metrics.csv) · [evidencia](lro/results/evidence.json) · [verificación independiente](lro/verification.json).
+
+## Fuente candidata IVL C343 (pendiente)
+
+Samuelsson et al. (2018), [10.2166/wst.2018.350](https://doi.org/10.2166/wst.2018.350), describe experimentos de fallo de sondas de oxígeno de alta frecuencia en depuradoras. El artículo indica que los datos preprocesados están disponibles a través del informe IVL C343 bajo CC BY 4.0; una tesis describe otra denominación de licencia. Aquí no se han verificado el archivo descargable ni su registro específico de licencia. Para IVL C343 siguen pendientes la adquisición, integridad, estructura, unidades, etiquetas y derechos. Un ensayo de respuesta a impulsos en depuradoras no equivale a validación acuícola. IN/OUT de Royer son lugares de medición diferentes, no sondas redundantes etiquetadas; no se pueden usar como verdad de fallo. No inferir averías de diferencias espaciales.
 
 ## Reproducción y evidencias
 
