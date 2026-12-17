@@ -1,0 +1,235 @@
+{
+  "audit": "PASS",
+  "scope": "post-hoc counterfactual and literal protocol sensitivity, no threshold selection",
+  "synthetic_rows": 120960,
+  "max_regeneration_error": 5.000444502911705e-12,
+  "synthetic_sha256": "b3adead824eda0cf31c9be913ce13962c595208c993318bb023f397125931ac9",
+  "counterfactual": [
+    {
+      "kind": "clean",
+      "method": "discrepancy_only",
+      "episode": 0,
+      "original_overlap": 0,
+      "baseline_overlap": 0,
+      "new_alert_point_overlap": 0,
+      "episode_only_if_none_in_baseline": 0
+    },
+    {
+      "kind": "clean",
+      "method": "redundant",
+      "episode": 0,
+      "original_overlap": 0,
+      "baseline_overlap": 0,
+      "new_alert_point_overlap": 0,
+      "episode_only_if_none_in_baseline": 0
+    },
+    {
+      "kind": "clean",
+      "method": "single",
+      "episode": 0,
+      "original_overlap": 0,
+      "baseline_overlap": 0,
+      "new_alert_point_overlap": 0,
+      "episode_only_if_none_in_baseline": 0
+    },
+    {
+      "kind": "common_drift",
+      "method": "discrepancy_only",
+      "episode": 30,
+      "original_overlap": 0,
+      "baseline_overlap": 0,
+      "new_alert_point_overlap": 0,
+      "episode_only_if_none_in_baseline": 0
+    },
+    {
+      "kind": "common_drift",
+      "method": "redundant",
+      "episode": 30,
+      "original_overlap": 15,
+      "baseline_overlap": 15,
+      "new_alert_point_overlap": 0,
+      "episode_only_if_none_in_baseline": 0
+    },
+    {
+      "kind": "common_drift",
+      "method": "single",
+      "episode": 30,
+      "original_overlap": 15,
+      "baseline_overlap": 15,
+      "new_alert_point_overlap": 0,
+      "episode_only_if_none_in_baseline": 0
+    },
+    {
+      "kind": "drift",
+      "method": "discrepancy_only",
+      "episode": 30,
+      "original_overlap": 30,
+      "baseline_overlap": 0,
+      "new_alert_point_overlap": 30,
+      "episode_only_if_none_in_baseline": 30
+    },
+    {
+      "kind": "drift",
+      "method": "redundant",
+      "episode": 30,
+      "original_overlap": 30,
+      "baseline_overlap": 15,
+      "new_alert_point_overlap": 30,
+      "episode_only_if_none_in_baseline": 15
+    },
+    {
+      "kind": "drift",
+      "method": "single",
+      "episode": 30,
+      "original_overlap": 15,
+      "baseline_overlap": 15,
+      "new_alert_point_overlap": 0,
+      "episode_only_if_none_in_baseline": 0
+    },
+    {
+      "kind": "missing",
+      "method": "discrepancy_only",
+      "episode": 30,
+      "original_overlap": 0,
+      "baseline_overlap": 0,
+      "new_alert_point_overlap": 0,
+      "episode_only_if_none_in_baseline": 0
+    },
+    {
+      "kind": "missing",
+      "method": "redundant",
+      "episode": 30,
+      "original_overlap": 30,
+      "baseline_overlap": 4,
+      "new_alert_point_overlap": 30,
+      "episode_only_if_none_in_baseline": 26
+    },
+    {
+      "kind": "missing",
+      "method": "single",
+      "episode": 30,
+      "original_overlap": 30,
+      "baseline_overlap": 4,
+      "new_alert_point_overlap": 30,
+      "episode_only_if_none_in_baseline": 26
+    },
+    {
+      "kind": "spike",
+      "method": "discrepancy_only",
+      "episode": 30,
+      "original_overlap": 30,
+      "baseline_overlap": 0,
+      "new_alert_point_overlap": 30,
+      "episode_only_if_none_in_baseline": 30
+    },
+    {
+      "kind": "spike",
+      "method": "redundant",
+      "episode": 30,
+      "original_overlap": 30,
+      "baseline_overlap": 0,
+      "new_alert_point_overlap": 30,
+      "episode_only_if_none_in_baseline": 30
+    },
+    {
+      "kind": "spike",
+      "method": "single",
+      "episode": 30,
+      "original_overlap": 30,
+      "baseline_overlap": 0,
+      "new_alert_point_overlap": 30,
+      "episode_only_if_none_in_baseline": 30
+    },
+    {
+      "kind": "stuck",
+      "method": "discrepancy_only",
+      "episode": 30,
+      "original_overlap": 29,
+      "baseline_overlap": 0,
+      "new_alert_point_overlap": 29,
+      "episode_only_if_none_in_baseline": 29
+    },
+    {
+      "kind": "stuck",
+      "method": "redundant",
+      "episode": 30,
+      "original_overlap": 30,
+      "baseline_overlap": 6,
+      "new_alert_point_overlap": 30,
+      "episode_only_if_none_in_baseline": 24
+    },
+    {
+      "kind": "stuck",
+      "method": "single",
+      "episode": 30,
+      "original_overlap": 30,
+      "baseline_overlap": 6,
+      "new_alert_point_overlap": 30,
+      "episode_only_if_none_in_baseline": 24
+    }
+  ],
+  "real_rule_sensitivity": [
+    {
+      "site": "MainStreet2017.csv",
+      "identical_values": 4,
+      "episodes": 12,
+      "detected": 1,
+      "unmatched_groups": 708,
+      "tp": 3,
+      "fp": 1626,
+      "observed_rows": 35019
+    },
+    {
+      "site": "MainStreet2017.csv",
+      "identical_values": 5,
+      "episodes": 12,
+      "detected": 1,
+      "unmatched_groups": 369,
+      "tp": 2,
+      "fp": 918,
+      "observed_rows": 35019
+    },
+    {
+      "site": "FranklinBasin2017.csv",
+      "identical_values": 4,
+      "episodes": 11,
+      "detected": 4,
+      "unmatched_groups": 588,
+      "tp": 7,
+      "fp": 1067,
+      "observed_rows": 35032
+    },
+    {
+      "site": "FranklinBasin2017.csv",
+      "identical_values": 5,
+      "episodes": 11,
+      "detected": 2,
+      "unmatched_groups": 265,
+      "tp": 3,
+      "fp": 480,
+      "observed_rows": 35032
+    },
+    {
+      "site": "Mendon2017.csv",
+      "identical_values": 4,
+      "episodes": 12,
+      "detected": 3,
+      "unmatched_groups": 441,
+      "tp": 3,
+      "fp": 845,
+      "observed_rows": 35025
+    },
+    {
+      "site": "Mendon2017.csv",
+      "identical_values": 5,
+      "episodes": 12,
+      "detected": 1,
+      "unmatched_groups": 212,
+      "tp": 1,
+      "fp": 404,
+      "observed_rows": 35025
+    }
+  ],
+  "numpy": "2.3.5",
+  "sqlite": "3.55.0"
+}
