@@ -4,11 +4,17 @@
 
 **Autor:** Ricardo Rubio Albacete · DATUM LAB · [ORCID](https://orcid.org/0009-0000-2425-584X)
 
-## Candidato editorial v0.2 (17-12-2026)
+## Preprint exploratorio v0.2.1 — 17-12-2026
+
+[PDF bilingüe](manuscript/DATUM_L04_Preprint_ES_EN_v0.2.1.pdf) · [Texto fuente](manuscript/DATUM_L04_Preprint_ES_EN_v0.2.1.md) · [Derechos y difusión](publication/RIGHTS_AND_RELEASE.md) · [Manifiesto SHA-256](publication/PUBLICATION_MANIFEST.json).
+
+El autor autorizó su difusión como preprint exploratorio el 17-12-2026. No revisado por pares ni validado en campo; no es una consigna operacional. No hay DOI asignado a esta línea. El texto original está bajo CC BY 4.0, el software MIT; los datos de terceros conservan sus derechos.
+
+## Candidato editorial histórico v0.2 (17-12-2026)
 
 [Manuscrito bilingüe revisado](manuscript/DATUM_L04_Candidate_ES_EN_v0.2.md) · [Revisión crítica](review/REVIEW_ES_EN.md) · [Manifiesto de auditoría](review/REVIEW_MANIFEST.json).
 
-Contrafactual sintético sin fallo: las 15/30 coincidencias de alarma en deriva común también existen sin fallo; ningún nuevo punto de alarma. Con cuatro lecturas iguales, 1.737 grupos sin coincidencia en LRO. Sin validación de averías reales. Los resultados previos quedan intactos; el candidato actual sustituye interpretaciones editoriales anteriores, no las evidencias congeladas. Candidato exploratorio, sin revisión por pares ni aprobación para difusión.
+Contrafactual sintético sin fallo: las 15/30 coincidencias de alarma en deriva común también existen sin fallo; ningún nuevo punto de alarma. Con cuatro lecturas iguales, 1.737 grupos sin coincidencia en LRO. Sin validación de averías reales. Los resultados previos quedan intactos; el candidato actual sustituye interpretaciones editoriales anteriores, no las evidencias congeladas. Candidato histórico, sustituido por v0.2.1 arriba.
 
 ## Pregunta y hallazgos preliminares
 
@@ -32,6 +38,6 @@ Se preservan el [protocolo congelado del piloto sintético conjunto](pilot/PROTO
 
 ## Estado científico
 
-Investigación exclusivamente exploratoria. No se declara aceptación científica, consigna operativa, despliegue, validación de campo independiente ni DOI para esta línea. Preparar el repositorio no implica autorización de publicación. Las fuentes de terceros conservan sus derechos respectivos. El software original se rige por la licencia MIT del repositorio.
+Investigación exclusivamente exploratoria. No se declara aceptación científica, consigna operativa, despliegue, validación de campo independiente ni DOI para esta línea. La autorización de publicación se limita al preprint v0.2.1. Las fuentes de terceros conservan sus derechos respectivos. El software original se rige por la licencia MIT del repositorio.
 
 [L01 — Biometric sampling](https://github.com/p0p1as71/datum-trout-biometric-sampling) · [L01 preprint](https://doi.org/10.5281/zenodo.25167461)

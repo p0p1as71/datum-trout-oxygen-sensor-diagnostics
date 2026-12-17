@@ -4,11 +4,17 @@
 
 **Author:** Ricardo Rubio Albacete · DATUM LAB · [ORCID](https://orcid.org/0009-0000-2425-584X)
 
-## Editorial candidate v0.2 (2026-12-17)
+## Exploratory preprint v0.2.1 — 2026-12-17
+
+[Bilingual PDF](manuscript/DATUM_L04_Preprint_ES_EN_v0.2.1.pdf) · [Source manuscript](manuscript/DATUM_L04_Preprint_ES_EN_v0.2.1.md) · [Rights and release](publication/RIGHTS_AND_RELEASE.md) · [SHA-256 manifest](publication/PUBLICATION_MANIFEST.json).
+
+Author authorized dissemination as an exploratory preprint on 2026-12-17. Not peer-reviewed or field-validated; not an operational recommendation. No DOI assigned to this line. Original text CC BY 4.0; code MIT; third-party data retain their rights.
+
+## Historical editorial candidate v0.2 (2026-12-17)
 
 [Revised bilingual manuscript](manuscript/DATUM_L04_Candidate_ES_EN_v0.2.md) · [Critical review](review/REVIEW_ES_EN.md) · [Audit manifest](review/REVIEW_MANIFEST.json).
 
-Paired synthetic no-fault counterfactual: 15/30 common-drift alarm overlaps also occurred without faults; no new alarm point. Literal four-reading sensitivity in LRO increases unmatched groups to 1,737. No actual probe-fault validation. Earlier pilot and external experiment outputs remain unchanged; this candidate supersedes prior editorial interpretations, not the frozen evidence. Exploratory preprint candidate only; not peer-reviewed or approved for release.
+Paired synthetic no-fault counterfactual: 15/30 common-drift alarm overlaps also occurred without faults; no new alarm point. Literal four-reading sensitivity in LRO increases unmatched groups to 1,737. No actual probe-fault validation. Earlier pilot and external experiment outputs remain unchanged; this candidate supersedes prior editorial interpretations, not the frozen evidence. Historical candidate, superseded by v0.2.1 above.
 
 ## Research question and preliminary findings
 
@@ -32,6 +38,6 @@ The frozen [joint synthetic pilot protocol](pilot/PROTOCOL_ES_EN.md), [sources](
 
 ## Scientific status
 
-Exploratory research only. No scientific acceptance, operational threshold, deployment, independent field validation or DOI for this line is claimed. Repository preparation does not imply authorization to publish. Third-party sources retain their respective rights. Original software is covered by the repository MIT license.
+Exploratory research only. No scientific acceptance, operational threshold, deployment, independent field validation or DOI for this line is claimed. Release authorization applies only to the v0.2.1 exploratory preprint. Third-party sources retain their respective rights. Original software is covered by the repository MIT license.
 
 [L01 — Biometric sampling](https://github.com/p0p1as71/datum-trout-biometric-sampling) · [L01 preprint](https://doi.org/10.5281/zenodo.25167461)
