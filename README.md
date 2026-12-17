@@ -4,6 +4,12 @@
 
 **Author:** Ricardo Rubio Albacete · DATUM LAB · [ORCID](https://orcid.org/0009-0000-2425-584X)
 
+## Editorial candidate v0.2 (2026-12-17)
+
+[Revised bilingual manuscript](manuscript/DATUM_L04_Candidate_ES_EN_v0.2.md) · [Critical review](review/REVIEW_ES_EN.md) · [Audit manifest](review/REVIEW_MANIFEST.json).
+
+Paired synthetic no-fault counterfactual: 15/30 common-drift alarm overlaps also occurred without faults; no new alarm point. Literal four-reading sensitivity in LRO increases unmatched groups to 1,737. No actual probe-fault validation. Earlier pilot and external experiment outputs remain unchanged; this candidate supersedes prior editorial interpretations, not the frozen evidence. Exploratory preprint candidate only; not peer-reviewed or approved for release.
+
 ## Research question and preliminary findings
 
 Can redundant sensors help distinguish instrument faults from a genuine process change? L04-E01 **synthetic** pilot: 180 independent seven-day series (30 per fault/clean category), two sensors with independent noise and common underlying process. Combined rules detected 30/30 individual drift episodes versus 15/30 for single-sensor rules, with 25.92 h mean delay among detected events versus 7.83 h among the smaller single-sensor detected subset. These delays are not directly comparable because the detected subsets differ. Common drift: 15/30 for both combined and single rules, not attributable to redundancy; other process alarms may overlap fault intervals.
